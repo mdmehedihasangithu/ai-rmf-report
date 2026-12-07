@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-rmf-report"
+version = "0.0.1"
+description = "Generates an evaluation report for a model organized by the four NIST AI RMF functions: Govern, Map, Measure, Manage."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "Md Mehedi Hasan" }]
+keywords = ["NIST AI RMF", "trustworthy AI", "model evaluation", "AI governance"]
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "jinja2>=3.1.6",
+    "pyyaml>=6.0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ai_rmf_report = ["*.yaml", "templates/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

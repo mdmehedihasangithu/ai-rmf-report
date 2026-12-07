@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "ai-rmf-report: NIST AI RMF evaluation reports for machine-learning models"
+type: software
+license: Apache-2.0
+version: "0.0.1"
+abstract: "Generates an evaluation report for a model organized by the four NIST AI RMF functions: Govern, Map, Measure, Manage."
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+repository-code: "https://github.com/mdmehedihasangithu/ai-rmf-report"
+# doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
+# date-released: "2027-MM-DD"     <- set at each release
+keywords:
+  - "NIST AI RMF"
+  - "trustworthy AI"
+  - "model evaluation"
+  - "AI governance"
+references:
+  - type: report
+    title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+    authors:
+      - name: "National Institute of Standards and Technology"
+    year: 2023
+    doi: "10.6028/NIST.AI.100-1"

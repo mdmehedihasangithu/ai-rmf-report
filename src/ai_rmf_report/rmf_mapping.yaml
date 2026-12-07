@@ -1,0 +1,63 @@
+# Mapping from this tool's checks and documentation fields to the NIST AI RMF.
+#
+# TODO (researcher): fill in every `category` with the exact category or
+# subcategory ID(s) from NIST AI 100-1, AI RMF 1.0
+# (https://doi.org/10.6028/NIST.AI.100-1), copied exactly as the document
+# writes them (for example the MEASURE 2.x subcategories). Use a list when a
+# check supports several. Cite the document in the report and docs/methods.md.
+#
+# The `function` values below are starting suggestions only; confirm each one
+# against the AI RMF Core tables before the first release.
+# `rmf.validate_mapping` reports every entry still marked TODO.
+
+checks:
+  accuracy:
+    function: MEASURE
+    category: TODO
+  noise_robustness:
+    function: MEASURE
+    category: TODO
+  drift_psi:
+    function: MEASURE      # decide whether production monitoring belongs under MANAGE too
+    category: TODO
+  group_fairness:
+    function: MEASURE
+    category: TODO
+  explanation_stability:
+    function: MEASURE
+    category: TODO
+
+model_info:
+  model_name:
+    function: MAP
+    category: TODO
+  version:
+    function: GOVERN
+    category: TODO
+  source_tool:
+    function: MAP
+    category: TODO
+  owner:
+    function: GOVERN
+    category: TODO
+  human_oversight:
+    function: GOVERN
+    category: TODO
+  intended_use:
+    function: MAP
+    category: TODO
+  out_of_scope_uses:
+    function: MAP
+    category: TODO
+  training_data:
+    function: MAP
+    category: TODO
+  known_limitations:
+    function: MAP
+    category: TODO
+  monitoring_plan:
+    function: MANAGE
+    category: TODO
+  incident_response:
+    function: MANAGE
+    category: TODO
