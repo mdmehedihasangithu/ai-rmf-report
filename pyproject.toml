@@ -8,7 +8,7 @@ version = "0.0.1"
 description = "Generates an evaluation report for a model organized by the four NIST AI RMF functions: Govern, Map, Measure, Manage."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 authors = [{ name = "Md Mehedi Hasan" }]
 keywords = ["NIST AI RMF", "trustworthy AI", "model evaluation", "AI governance"]
 dependencies = [
